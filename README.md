@@ -188,7 +188,7 @@ batch=1 是 **GEMV**（矩阵×向量），batch≥2 变成 **GEMM**（矩阵×�
 
 ---
 
-## 四、根因：sm_75 无 Tensor Core 时 fp16 GEMM 的小 M 塌陷
+## 四、定位到 GEMM：无 Tensor Core 的 sm_75 卡上 fp16 GEMM 的小 M 塌陷
 
 脱离 vLLM，直接测裸 PyTorch 矩阵乘（`gemm_cliff.py`，形状取自模型实际层）：
 
@@ -214,14 +214,16 @@ batch=1 是 **GEMV**（矩阵×向量），batch≥2 变成 **GEMM**（矩阵×�
 另两组形状（MLP down、QKV proj）呈现完全一致的模式。
 
 **结论：GTX 16 系是 Turing 架构但移除了 Tensor Core。**
-cuBLAS 在 sm_75 上的 **fp16 GEMM 小 M 路径是病态的**（M≥2 即塌到 4~5 GiB/s），
-而 fp16 GEMV（M=1）和所有 fp32 路径都正常。vLLM 的 batch 悬崖只是这一底层现象的放大。
+在这张卡上（torch 2.13.0+cu130 自带的 cuBLAS），**fp16 GEMM 的小 M 路径塌陷**（M≥2 即塌到 4~5 GiB/s），
+而 fp16 GEMV（M=1）和 fp32 没有这种塌陷。vLLM 的 batch 悬崖是这一底层现象的放大。
+同为 sm_75、带 Tensor Core 的 T4 上不塌（见顶部「验证状态」），所以缺 Tensor Core 是最可能的解释；
+两次运行的 cuBLAS 版本也不同，这一点要等版本对齐的重跑才能排除。
 
 ---
 
 ## 五、验证：反直觉的预测
 
-如果根因成立，那么**在这张卡上批量推理用 fp32 应该比 fp16 快**。用 `--dtype float32` 重跑：
+如果这个解释成立，那么**在这张卡上批量推理用 fp32 应该比 fp16 快**。用 `--dtype float32` 重跑：
 
 | 一次性并发 | fp16 吞吐 | **fp32 吞吐** | 提升 | fp32 TPOT |
 |---|---|---|---|---|

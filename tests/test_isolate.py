@@ -64,6 +64,8 @@ class IsolateRequestTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(result["measurement_status"], "complete")
         self.assertEqual(result["tot_tok"], 21)
         self.assertEqual(result["burst"], 3)
+        # warmup asks for 4 tokens, each burst request for the n_tok it was given
+        self.assertEqual([r["max_tokens"] for r in session.requests], [4, 64, 64, 64])
 
 
 class IsolateCLITests(unittest.TestCase):

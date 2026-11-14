@@ -480,7 +480,9 @@ STREAM_MANIFEST = os.path.join("streaming_accounting_20260918", "evidence",
 # 2026-11-03 起这些说法超出证据：两卡的 torch/CUDA/驱动/系统/SM 数都不同，
 # 所以 GTX 1650 → T4 不是只差 Tensor Core 一个变量的受控对照。
 OVERCLAIMS = ["唯一差别", "控制变量唯有", "已由受控对照实验确认", "Tesla T4 受控对照",
-              "only one variable", "One variable differs"]
+              "only one variable", "One variable differs",
+              # 第四节：T4 同为 sm_75 却不塌，「sm_75 上的 cuBLAS 病态」与「根因」都说过头
+              "根因：sm_75", "cuBLAS 在 sm_75 上的"]
 
 
 def check_first_screen(readme, nbd):
