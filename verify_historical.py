@@ -15,7 +15,7 @@ import subprocess
 import sys
 
 MANIFEST = "historical/d933443/manifest.json"
-MANIFEST_SHA256 = "7dae92a1c13522da76968e0c32e680961da3773e1f449f264ddb8931d0d7a10c"
+MANIFEST_SHA256 = "cae675a267a99b8fba5d2526dd7382ec03988fbefaebc91415f9f2cce14c49d2"
 
 
 def source_commit_available(root, commit):
