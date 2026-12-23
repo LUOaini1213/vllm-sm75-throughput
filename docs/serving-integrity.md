@@ -74,7 +74,7 @@ python -O -B verify_historical.py
 ```
 
 The historical manifest is bound by a SHA256 constant in `verify_historical.py`.
-It protects 29 existing historical files (all raw `results_t4`, notebooks, other
+It protects 28 existing historical files (all raw `results_t4`, notebooks, other
 source/docs/license) and three frozen script snapshots. The checker also compares
 the snapshots byte-for-byte with recorded Git source
 `d93344334567f7292099e6b7f1d661fee5f5f7b5`. That comparison needs the commit in
@@ -99,6 +99,12 @@ Three of the then 30 entries were re-recorded on 2026-11-01, when the unpushed
 `d933443_sha256` and says what changed under `amended_by`; the dip_causal change
 is two inserted correction pointers (2026-09-13 and 2026-09-18), not new data. The other 27 entries and
 both snapshots are unchanged.
+
+On 2026-12-23 six entries were re-recorded the same way after notes to self were
+reworded in two notebooks, three `results_t4` text files and the September research
+note: wording only, no measurement changed. The unverified raw search output
+`docs/_调研候选36条_2026-09-07.md` was removed from the tree (it stays readable in
+commit d933443), so the count went from 29 to 28.
 
 The `.py.txt` snapshots are audit artifacts only, are not imported or executed,
 and cannot validate the revised runtime or support new performance claims.

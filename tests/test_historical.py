@@ -22,12 +22,12 @@ class HistoricalTests(unittest.TestCase):
     def test_original_bytes_and_historical_files(self):
         result = verify_history(ROOT, git_source=True)
         self.assertEqual(result["frozen_scripts"], 3)
-        self.assertEqual(result["unchanged_historical_files"], 29)
+        self.assertEqual(result["unchanged_historical_files"], 28)
         self.assertEqual(result["source_commit"], self.SOURCE)
 
     def test_hash_layer_counts_without_git(self):
         result = verify_history(ROOT)
-        self.assertEqual((result["frozen_scripts"], result["unchanged_historical_files"]), (3, 29))
+        self.assertEqual((result["frozen_scripts"], result["unchanged_historical_files"]), (3, 28))
         self.assertFalse(result["git_source_checked"])
 
     def test_isolate_snapshot_is_the_old_chunk_counting_client(self):
