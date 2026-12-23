@@ -107,9 +107,9 @@
     },
     {
       "path": "results_t4/quant_fp16_awq_gptq_2026-09-05.txt",
-      "sha256": "84d8c9cdf654656c48637e35dee82217704aeb98a1f0ae4c6588ff94508f15b2",
+      "sha256": "86d57d158e3311dcaa9dd4b44f1cc7eb535c84c46befd9f7a422e9027ea264b6",
       "d933443_sha256": "afff598e5f6bc899469b057f10445f353e68276decf61c3b25f985aa2c1ca760",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 and 2026-12-24 review fixes: wording only (notes to self reworded or removed); no measurement changed"
     },
     {
       "path": "results_t4/roofline_decode_2026-09-05.txt",

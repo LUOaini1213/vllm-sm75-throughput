@@ -2,7 +2,7 @@
 Colab Tesla T4 (sm_75, 15360 MiB, 无 Marlin) · Qwen2.5-1.5B-Instruct
 vLLM 0.28.0 · max-model-len 2048 · gpu-memory-utilization 0.85 · 跑于 2026-09-05
 
-对应 JD：「开展模型量化实验（INT4 QAT / GPTQ / AWQ），验证精度与性能平衡」
+目的：比较 INT4 量化（GPTQ / AWQ）与 fp16 的吞吐，精度只用贪心输出一致率粗看。
 做的是训练后量化（PTQ），加载社区已量化权重。**QAT 未做。**
 
 ================================================================
