@@ -104,8 +104,8 @@ On 2026-12-23 six entries were re-recorded the same way after wording changes in
 notebooks, three `results_t4` text files and the September research note; no
 measurement changed. The unverified raw search output
 `docs/_调研候选36条_2026-09-07.md` was dropped, so the count went from 29 to 28. On
-2026-12-24 one of the six, `results_t4/quant_fp16_awq_gptq_2026-09-05.txt`, was
-re-recorded again for two reworded lines.
+2026-12-24 two of the six, `results_t4/quant_fp16_awq_gptq_2026-09-05.txt` and
+`cloud_quant_matrix.ipynb`, were re-recorded again for two reworded lines each.
 
 The `.py.txt` snapshots are audit artifacts only, are not imported or executed,
 and cannot validate the revised runtime or support new performance claims.

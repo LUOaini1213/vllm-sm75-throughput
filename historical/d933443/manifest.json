@@ -43,9 +43,9 @@
     },
     {
       "path": "cloud_quant_matrix.ipynb",
-      "sha256": "31539ff0bd2f22c25f6bfd10ef8fdbd9449d87cc190a974e6cc33955a4041606",
+      "sha256": "8b84cb77292800251c13ea3c53124f18bd5c88a544671084a55e8339cf8ef454",
       "d933443_sha256": "3d1902fee6037f034abb24b56d02bafe7c6deee39695d570ca06283374d4315b",
-      "amended_by": "2026-12-23 review fix: wording only; no measurement changed"
+      "amended_by": "2026-12-23 and 2026-12-24 review fixes: wording only; no measurement changed"
     },
     {
       "path": "cloud_roofline_decode.ipynb",

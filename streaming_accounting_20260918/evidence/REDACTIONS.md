@@ -1,9 +1,9 @@
-# Edits to the raw evidence (2026-11-03)
+# Edits to the raw evidence (2026-11-03 and 2026-12-24)
 
 The run logs and manifests in this folder are kept as they were written, with two
 exceptions. Three files contained the absolute path of the author's local checkout
 (a WSL `/mnt/c/Users/...` path). On 2026-11-03 that prefix was replaced with
-`<repo>/streaming_accounting_20260918`, the present name of this directory:
+`<repo>/streaming_accounting_20260918`, the present path of the folder above this one:
 
 | File | Occurrences replaced |
 |---|---:|
