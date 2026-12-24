@@ -519,7 +519,7 @@ B32 ÷ A32 的吞吐比 1.41× 与同表 TPOT 比 1.02× 打架；默认后端 D
 → 因果实证原始数据：[`results_t4/dip_causal_2026-09-08.txt`](results_t4/dip_causal_2026-09-08.txt)
 → 09-07 两条更正的完整依据：[`results_t4/corrections_2026-09-07.txt`](results_t4/corrections_2026-09-07.txt)
 → 09-13 对 batch 32 吞吐分母的更正：[`results_t4/corrections_2026-09-13.txt`](results_t4/corrections_2026-09-13.txt)
-（旧结果文件一律不改、留档，更正另立新文件）
+（旧结果文件里的测量数据一律不改，更正另立新文件；文字只加过指向更正的提示、改过个别措辞，受哈希约束的文件每次改动都记在 [`docs/serving-integrity.md`](docs/serving-integrity.md)）
 
 ## 复现
 

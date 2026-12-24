@@ -50,7 +50,7 @@ python quality_eval.py --url http://127.0.0.1:8018/v1/chat/completions \
 ## 尚未覆盖的范围
 
 - 多 GPU / 分布式训练或推理、通信优化、异构集群资源调度尚未实做。
-- 没有本轮 INT4 QAT / 新量化算法实现；旧 AWQ、GPTQ 是加载已有社区量化权重的对照。
+- 没有本轮 INT4 QAT / 新量化算法实现；旧 AWQ、GPTQ 是加载 Qwen 官方已量化权重的对照。
 - 没有本轮公开大规模任务基准、长上下文负载、持续生产流量、故障注入平台、正式 SLO 运维。
 - 该练习为 AI 辅助实现。
 
@@ -65,4 +65,4 @@ python quality_eval.py --url http://127.0.0.1:8018/v1/chat/completions \
 - `audit_history.py`：旧结果复算，显式区分旧测量与新分析。
 - `analyze_results.py`：验证完整原始结果后生成报告，未完成实验时拒绝生成性能报告。
 - `inventory_model.py`：已缓存权重与配置哈希，不下载模型。
-- `evidence/`：真实运行日志、原始请求、清理结果与复算数据。三份文件里的本机绝对路径已替换为 `<repo>/`，见 [`evidence/REDACTIONS.md`](evidence/REDACTIONS.md)。
+- `evidence/`：真实运行日志、原始请求、清理结果与复算数据。三份文件里的本机绝对路径已替换为 `<repo>/`，`historical_check_claims.log` 改过一个词，见 [`evidence/REDACTIONS.md`](evidence/REDACTIONS.md)。

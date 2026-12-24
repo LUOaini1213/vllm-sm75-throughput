@@ -43,15 +43,15 @@
     },
     {
       "path": "cloud_quant_matrix.ipynb",
-      "sha256": "31539ff0bd2f22c25f6bfd10ef8fdbd9449d87cc190a974e6cc33955a4041606",
+      "sha256": "8b84cb77292800251c13ea3c53124f18bd5c88a544671084a55e8339cf8ef454",
       "d933443_sha256": "3d1902fee6037f034abb24b56d02bafe7c6deee39695d570ca06283374d4315b",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 and 2026-12-24 review fixes: wording only; no measurement changed"
     },
     {
       "path": "cloud_roofline_decode.ipynb",
       "sha256": "7f376f2ee00599dc5d46275769a8b76ef29a7412c794dad3b6b5b0ab2f5800ab",
       "d933443_sha256": "866c2ff881fcdc3358be9a9a909481ef4261464a4506e6d275b9c77924affd05",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 review fix: wording only; no measurement changed"
     },
     {
       "path": "cloud_sglang_repeat.ipynb",
@@ -79,7 +79,7 @@
       "path": "docs/下一步_优化方向调研_2026-09-07.md",
       "sha256": "179517091e0dd5b024f20006efea8cf7fe085da39e5deae16852308753006628",
       "d933443_sha256": "fa4bece1f4259312473a2528433b4468de2fd60eb080eada25834124c2c435c5",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 review fix: wording only; no measurement changed"
     },
     {
       "path": "gemm_cliff.py",
@@ -89,7 +89,7 @@
       "path": "results_t4/corrections_2026-09-07.txt",
       "sha256": "0227c68a79b81a0f1eda5810656e53f93d964cacd4068acdf2d44d8c7c0804dc",
       "d933443_sha256": "d781d9b18534cc3471033777540f6d294479c6522d6a812dbc98c97b9ea16621",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 review fix: wording only; no measurement changed"
     },
     {
       "path": "results_t4/dip_causal_2026-09-08.txt",
@@ -107,15 +107,15 @@
     },
     {
       "path": "results_t4/quant_fp16_awq_gptq_2026-09-05.txt",
-      "sha256": "84d8c9cdf654656c48637e35dee82217704aeb98a1f0ae4c6588ff94508f15b2",
+      "sha256": "c06e1020f2152e5bdd201e24bbcacd2157592adc79eb437e6d493d999cc8d282",
       "d933443_sha256": "afff598e5f6bc899469b057f10445f353e68276decf61c3b25f985aa2c1ca760",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 and 2026-12-24 review fixes: wording only; no measurement changed"
     },
     {
       "path": "results_t4/roofline_decode_2026-09-05.txt",
       "sha256": "62f796392e08693106e3f0642f6897298a4fc7bb7d0217d86671f68937f864ee",
       "d933443_sha256": "3bddeb0b59fa6371088fc1b95bfd059f0d76eb8dc1537f3c2d2fcc2f3b2c3ac9",
-      "amended_by": "2026-12-23 review fix: wording only (notes to self reworded or removed); no measurement changed"
+      "amended_by": "2026-12-23 review fix: wording only; no measurement changed"
     },
     {
       "path": "results_t4/sglang_attempt_notes.md",
